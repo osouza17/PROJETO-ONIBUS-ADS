@@ -10,3 +10,5 @@ O sistema apresenta a linha e o sentido, pontos de embarque e desembarque, parad
 3. Execute as células em ordem e informe os locais quando solicitado.
 
 > Nunca coloque o token no notebook nem envie o arquivo `.env` ao GitHub. A geocodificação usa o serviço Nominatim/OpenStreetMap e exige identificação da aplicação e respeito ao limite de uso.
+
+Projeto composto pelos componentes: Ana Ruas, Beatriz Paulino, Raianny Christine, Tito Souza.
